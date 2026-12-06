@@ -1,0 +1,4 @@
+node_modules/
+.yolksplattr-cache/
+sounds_split/
+.DS_Store
